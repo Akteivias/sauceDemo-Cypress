@@ -1,0 +1,26 @@
+{
+  "name": "saucedemo-cypress",
+  "version": "1.0.0",
+  "description": "Initial implementation of tests using Cypress/TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cy:open": "cypress open",
+    "cy:run:headless": "cypress run",
+    "cy:run:headed": "cypress run --headed"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Akteivias/sauceDemo-Cypress.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Akteivias/sauceDemo-Cypress/issues"
+  },
+  "homepage": "https://github.com/Akteivias/sauceDemo-Cypress#readme",
+  "devDependencies": {
+    "cypress": "^14.5.4",
+    "typescript": "^5.9.2"
+  }
+}
